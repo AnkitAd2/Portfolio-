@@ -1,0 +1,53 @@
+.services{
+    width: 100%;
+    height: 100vh;
+    align-items: center;   
+}
+
+.services> :nth-child(1){
+    font-size: 60px;
+    align-items: center;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 5rem;
+}
+
+.box{
+    display: flex;
+    margin-top: 5rem;
+    gap: 7px;
+    transition: 0.3s;
+}
+
+.box :hover{
+    transform: scale(1.01);
+}
+
+.box1{
+    align-items: center;
+    text-align: center;
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: white solid 2px;
+    padding: 5px 5px;
+}
+
+.box1 h1{
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.box1 p{
+    font-size: 20px;
+    text-align: center;
+}
+
+.box img{
+    width: 15rem;
+    height: 15rem;
+}
+
