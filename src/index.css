@@ -1,12 +1,56 @@
-*{
-    padding: 0;
+* {
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-body{
-    height: 100vh;
-    background: #161513;
-    color: white;
-    font-family: 'outflit';
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, rgba(218, 124, 37, 0.15), transparent 35%),
+      linear-gradient(180deg, #0b0b10 0%, #111116 100%);
+    color: #eef0f8;
+    font-family: 'Outfit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+.app {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    padding: 5rem 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #f7f7ff;
+}
+
+p {
+    color: #c7c9d5;
 }

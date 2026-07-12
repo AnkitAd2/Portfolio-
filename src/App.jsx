@@ -7,12 +7,12 @@ import Footer from './Components/Portfolio/Footer'
 
 const App = () => {
   return (
-    <div>
-      <Navbar/>
-      <Hero/>
-      <About/>
-      <Services/>
-      <Footer/>
+    <div className="app">
+      <Navbar />
+      <Hero />
+      <About />
+      <Services />
+      <Footer />
     </div>
   )
 }

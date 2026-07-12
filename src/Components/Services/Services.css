@@ -1,53 +1,57 @@
-.services{
-    width: 100%;
-    height: 100vh;
-    align-items: center;   
+.services {
+    padding: 4rem 0;
 }
 
-.services> :nth-child(1){
-    font-size: 60px;
-    align-items: center;
+.services > h1 {
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
     text-align: center;
-    font-weight: 600;
-    margin-top: 5rem;
+    font-weight: 700;
 }
 
-.box{
-    display: flex;
-    margin-top: 5rem;
-    gap: 7px;
-    transition: 0.3s;
+.box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
 }
 
-.box :hover{
-    transform: scale(1.01);
-}
-
-.box1{
-    align-items: center;
-    text-align: center;
-    margin-top: 3rem;
+.box1 {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    border: white solid 2px;
-    padding: 5px 5px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.box1 h1{
-    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+.box1:hover {
+    transform: translateY(-5px);
+    border-color: rgba(218, 124, 37, 0.5);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.box1 h1 {
+    font-size: 1.4rem;
+    background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    margin: 0;
 }
 
-.box1 p{
-    font-size: 20px;
-    text-align: center;
+.box1 p {
+    font-size: 1rem;
+    color: #d1d2e0;
 }
 
-.box img{
-    width: 15rem;
-    height: 15rem;
+.box img {
+    width: 100%;
+    height: 240px;
+    border-radius: 1.25rem;
+    object-fit: cover;
 }
 
